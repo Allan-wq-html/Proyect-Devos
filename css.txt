@@ -1,0 +1,94 @@
+🎨 Lista organizada de propiedades CSS
+📄 Selectores
+Selector	Descripción	Ejemplo
+*	Selector universal	* {margin:0}
+elemento	Selecciona etiquetas HTML	p {color:red}
+.clase	Selecciona clases	.menu {}
+#id	Selecciona un id	#header {}
+A B	Descendiente	div p {}
+A > B	Hijo directo	div > p {}
+A + B	Hermano adyacente	h1 + p {}
+A ~ B	Hermanos	h1 ~ p {}
+[atributo]	Por atributo	[type="text"]
+🎨 Colores y fondo
+Propiedad	Descripción	Ejemplo
+color	Color del texto	color:red
+background	Fondo completo	background:blue
+background-color	Color de fondo	background-color:black
+background-image	Imagen de fondo	background-image:url(img.jpg)
+background-repeat	Repetición del fondo	no-repeat
+background-size	Tamaño del fondo	cover
+background-position	Posición del fondo	center
+🔤 Texto y tipografía
+Propiedad	Descripción
+font-family	Tipo de letra
+font-size	Tamaño del texto
+font-weight	Grosor del texto
+font-style	Estilo (italic)
+text-align	Alineación
+text-decoration	Subrayado, etc
+text-transform	Mayúsculas/minúsculas
+line-height	Altura de línea
+letter-spacing	Espacio entre letras
+word-spacing	Espacio entre palabras
+📦 Modelo de caja (Box Model)
+Propiedad	Descripción
+width	Ancho
+height	Alto
+margin	Espacio exterior
+padding	Espacio interior
+border	Borde
+border-radius	Bordes redondeados
+box-sizing	Control del tamaño
+📐 Layout (disposición)
+Propiedad	Descripción
+display	Tipo de caja
+position	Tipo de posicionamiento
+top	Posición superior
+left	Posición izquierda
+right	Posición derecha
+bottom	Posición inferior
+float	Flotar elementos
+clear	Limpiar flotado
+z-index	Orden de capas
+📊 Flexbox
+Propiedad	Descripción
+display:flex	Activa flexbox
+flex-direction	Dirección
+justify-content	Alineación horizontal
+align-items	Alineación vertical
+flex-wrap	Salto de línea
+gap	Espacio entre elementos
+flex	Tamaño flexible
+🧱 Grid
+Propiedad	Descripción
+display:grid	Activa grid
+grid-template-columns	Columnas
+grid-template-rows	Filas
+grid-gap / gap	Espacio
+grid-column	Posición columna
+grid-row	Posición fila
+🖼️ Imágenes y multimedia
+Propiedad	Descripción
+object-fit	Ajuste de imagen
+object-position	Posición de imagen
+opacity	Transparencia
+✨ Efectos visuales
+Propiedad	Descripción
+box-shadow	Sombra de caja
+text-shadow	Sombra de texto
+filter	Filtros (blur, brightness)
+border-radius	Bordes redondeados
+🎞️ Animaciones y transiciones
+Propiedad	Descripción
+transition	Transición
+transition-duration	Duración
+transition-delay	Retraso
+transform	Transformaciones
+animation	Animación
+@keyframes	Definir animación
+📱 Responsive (adaptable)
+Propiedad	Descripción
+@media	Media queries
+max-width	Ancho máximo
+min-width	Ancho mínimo
